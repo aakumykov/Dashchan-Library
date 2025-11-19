@@ -4,6 +4,7 @@ group = 'chan.library'
 version = 0
 
 android {
+	namespace "chan.content"
 	defaultConfig {
 		buildConfigField '', 'class Private {\n' +
 				'@SuppressWarnings("unchecked") @SafeVarargs\n' +
@@ -15,4 +16,9 @@ android {
 				'if (Private.<Boolean, Object>expr()) {throw Private.<E, Object>expr();}}\n' +
 				'};\nprivate static final int __unused', '0'
 	}
+    buildFeatures {
+        renderScript true
+        aidl true
+		buildConfig true
+    }
 }

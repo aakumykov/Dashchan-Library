@@ -6,3 +6,11 @@ version = 0
 dependencies {
 	compileOnly project(':libraries:api')
 }
+
+android {
+    namespace "chan.text"
+    buildFeatures {
+        renderScript true
+        aidl true
+    }
+}
